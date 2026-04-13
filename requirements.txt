@@ -1,2 +1,4 @@
 aiogram
 requests
+openai
+python-dotenv
